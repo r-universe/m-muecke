@@ -5,6 +5,9 @@
 [submodule "bbk"]
 	path = bbk
 	url = https://github.com/m-muecke/bbk
+[submodule "chebpol"]
+	path = chebpol
+	url = https://github.com/m-muecke/chebpol
 [submodule "checkstring"]
 	path = checkstring
 	url = https://github.com/m-muecke/checkstring
